@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>Full Stack Web Development</h1>
+        <p>All the necessary steps and guides to become a Full Stack Web Developer.</p>
+    
+        <section>
+            <h2>Become a Fullstack Developer from Scratch </h2>
+            <p>Learn full-stack web development from the ground up in one complete course</p>
+            <iframe 
+            src="https://youtube.com/embed/LzMnsfqjzkA?si=_x8AeH6um5Zzm_wL"
+            title="Become a Fullstack Developer from Scratch"
+            height="350"
+            width="350"
+            >
+            </iframe>
+        </section>
+
+        <section>
+            <h2>Full Stack Web Development for Beginners Full Course</h2>
+            <p>Learn Full-stack web development in this full course for beginners.</p>
+            <iframe 
+            src="https://youtube.com/embed/nu_pCVPKzTk?si=bf5-CdytodRzeATi"
+            title="Full Stack Web Development for Beginners Full Course"
+            height="350"
+            width="300"
+            >
+            </iframe>
+        </section>
+
+        <section>
+            <h2>How to become a Full Stack Developer in 2025</h2>
+            <p>Full Stack Development Program with Generative AI.</p>
+            <iframe src="https://youtube.com/embed/Je_KYIM9QJc?si=MVEiC20eimjWnDDh"
+            title="How to become a Full Stack Developer in 2025"
+            height="350"
+            width="300"
+            >
+            </iframe>
+        </section>
+    </main>
+</body>
+
+</html>
